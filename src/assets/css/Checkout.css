@@ -1,0 +1,136 @@
+
+/* Checkout Section */
+.checkout__section {
+  padding: 60px 0;
+  background: #ffffff;
+}
+
+/* Section Heading */
+.checkout__heading {
+  font-size: 20px;
+  font-weight: 700;
+  color: #212245;
+  margin-bottom: 25px;
+}
+
+/* Shipping Form */
+.checkout__form {
+  background: #ffffff;
+  padding: 25px;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* Form Group */
+.checkout__form .form__group {
+  margin-bottom: 18px;
+}
+
+/* Input Fields */
+.checkout__form input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+  background: #f4f7ff;
+  color: #212245;
+  transition: 0.3s;
+}
+
+.checkout__form input:focus {
+  border-color: #df2020;
+  background: #ffffff;
+  box-shadow: 0 0 5px rgba(223, 32, 32, 0.15);
+}
+
+.checkout__form input::placeholder {
+  color: #777;
+}
+
+/* Payment Button */
+.checkout__form .addtocart__btn {
+  background: #df2020;
+  color: #ffffff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.checkout__form .addtocart__btn:hover {
+  background: #212245;
+}
+
+/* Order Summary Card */
+.checkout__bill {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+  position: sticky;
+  top: 100px;
+}
+
+/* Order Summary Heading */
+.checkout__bill::before {
+  content: "Order Summary";
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  color: #212245;
+  margin-bottom: 25px;
+}
+
+/* Subtotal and Shipping */
+.checkout__bill h6 {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 18px;
+  font-weight: 500;
+}
+
+.checkout__bill h6 span {
+  color: #212245;
+  font-weight: 600;
+}
+
+/* Total Amount */
+.checkout__total {
+  border-top: 1px solid #ddd;
+  margin-top: 20px;
+  padding-top: 18px;
+}
+
+.checkout__total h5 {
+  font-size: 19px;
+  font-weight: 700;
+  color: #212245;
+}
+
+.checkout__total span {
+  color: #df2020;
+}
+
+/* Responsive */
+@media only screen and (max-width: 768px) {
+  .checkout__section {
+    padding: 35px 0;
+  }
+
+  .checkout__form {
+    padding: 18px;
+    margin-bottom: 30px;
+  }
+
+  .checkout__bill {
+    position: static;
+    padding: 20px;
+  }
+}
